@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Anta&family=Boldonse&family=Dosis:wght@200..800&family=Iceberg&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Varela+Round&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.top-bar {
+  background: #ffb6c1;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.scroll-text {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll 40s linear infinite;
+  font-family: Poppins;
+  margin: 6px 0px;
+}
+
+.scroll-text span{
+  margin: 0px 20px;
+}
+
+.scroll-text:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+.navbar{
+  background-color: #fff0f5;
+  font-family: "Playfair Display", serif;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.offcanvas{
+  z-index: 10000;
+}
+
+.navbar-brand{
+  font-weight: 600;
+}
+
+.nav-link{
+  color: #444;
+}
+
+.nav-link:hover{
+  color: #e91e63;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+form{
+  width: 700px;
+}
+
+.form-control:focus{
+    box-shadow: none;
+}
+
+.wishlist-container {
+  padding: 20px;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+.wishlist-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.wishlist-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.img-box {
+  height: 220px;             
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9f9f9;      
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;       
+}
+
+.badge-discount {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  padding: 3px 8px;
+  font-size: 12px;
+}
+
+.content {
+  padding: 10px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.old {
+  text-decoration: line-through;
+  color: gray;
+  margin-left: 6px;
+}
+
+.rating {
+  color: orange;
+  font-size: 13px;
+}
+
+.delivery {
+  font-size: 13px;
+  color: green;
+}
+
+.btns {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cart-btn {
+  flex: 1;
+  background: black;
+  color: white;
+  border: none;
+  padding: 5px;
+}
+
+.remove-btn {
+  flex: 1;
+  background: red;
+  color: white;
+  border: none;
+}
+
+#toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+#toast.show {
+  opacity: 1;
+}

@@ -1,0 +1,377 @@
+[
+  {
+    "id" : 1,
+    "img" : [
+      "images/home/tshirt/tshirt-1.png", 
+      "images/home/tshirt/tshirt-1-01.png"
+    ],
+    "name" : "Classical Tshirt For Mens",
+    "price" : 259,
+    "discount": 20,
+    "category": "men",
+    "type":"tshirt",
+    "place": "home"
+  },
+  {
+    "id" : 2,
+    "img" : ["images/home/tshirt/tshirt-2.png"],
+    "name" : "Men's Half Sleeve T-shirts",
+    "price" : 199,
+    "discount": 26,
+    "category": "men",
+    "type":"tshirt",
+    "place": "home"
+  },
+  {
+    "id" : 3,
+    "img" : ["images/home/tshirt/tshirt-3.png"],
+    "name" : "Wear Your Style: Trendy T-Shirts for Every Occasion",
+    "price" : 203,
+    "discount": 15,
+    "category": "men",
+    "type":"tshirt",
+    "place": "home"
+  },
+  {
+    "id" : 4,
+    "img" : ["images/home/tshirt/tshirt-4.png"],
+    "name" : "Men's Color Block T-shirts Shirt, Half Sleeves, Summer Tshirt",
+    "price" : 270,
+    "discount": 10,
+    "category": "men",
+    "type":"tshirt",
+    "place": "home"
+  },
+  {
+    "id" : 5,
+    "img" : ["images/home/tshirt/tshirt-5.png"],
+    "name" : "BURRMELLOW Tshirts for men tshirt collar men",
+    "price" : 760,
+    "discount": 22,
+    "category": "men",
+    "type":"tshirt",
+    "place": "home"
+  },
+  {
+    "id" : 6,
+    "img" : ["images/home/tshirt/tshirt-6.png"],
+    "name" : "Men'S Printed Typography Round Neck OVERSIZED T-Shirt",
+    "price" : 202,
+    "discount": 30,
+    "category": "men",
+    "type":"tshirt",
+    "place": "home"
+  },
+  {
+    "id" : 7,
+    "img" : ["images/home/tshirt/tshirt-7.png"],
+    "name" : "Men Colorblock Hooded Neck Polyester Red, Black T-Shirt",
+    "price" : 127,
+    "discount": 35,
+    "category": "men",
+    "type":"tshirt",
+    "place": "home"
+  },
+  {
+    "id" : 8,
+    "img" : ["images/home/tshirt/tshirt-8.png"],
+    "name" : "Stylish Men’s Polyester T-Shirts | Men’s Fashion T-Shirts Polyester",
+    "price" : 189,
+    "discount": 38,  
+    "category": "men",
+    "type":"tshirt",
+    "place": "home"
+  },
+
+  {
+    "id" : 9,
+    "img" : ["images/home/sarees/1.webp"],
+    "name" : "Maroon Woven Design Silk Blend Saree With Unstitched Blouse Piece",
+    "price" : 760,
+    "discount": 16,
+    "category": "women",
+    "place": "home",
+    "type": "sarees"
+  },
+  {
+    "id" : 10,
+    "img" : ["images/home/sarees/2.webp"],
+    "name" : "Blue Embroidered Organza Saree With Unstitched Blouse Piece",
+    "price" : 550,
+    "discount": 10,
+    "category": "women",
+    "place": "home",
+    "type": "sarees"
+  },
+  {
+    "id" : 11,
+    "img" : ["images/home/sarees/3.webp"],
+    "name" : "Black Paisley Printed Silk Blend Saree With Unstitched Blouse Piece",
+    "price" : 440,
+    "discount": 15,
+    "category": "women",
+    "place": "home",
+    "type": "sarees"
+  },
+  {
+    "id" : 12,
+    "img" : ["images/home/sarees/4.webp"],
+    "name" : "Purple Woven Design Georgette Saree With Unstitched Blouse Piece",
+    "price" : 780,
+    "discount": 26,
+    "category": "women",
+    "place": "home",
+    "type": "sarees"
+  },
+  {
+    "id" : 13,
+    "img" : ["images/home/sarees/5.webp"],
+    "name" : "Green Printed Georgette Saree With Unstitched Blouse Piece",
+    "price" : 880,
+    "discount": 45,
+    "category": "women",
+    "place": "home",
+    "type": "sarees"
+  },
+  {
+    "id" : 14,
+    "img" : ["images/home/sarees/6.webp"],
+    "name" : "Black Embellished Georgette Dhoti Saree",
+    "price" : 960,
+    "discount": 50,
+    "category": "women",
+    "place": "home",
+    "type": "sarees"
+  },
+  {
+    "id" : 15,
+    "img" : ["images/home/sarees/7.webp"],
+    "name" : "Blue Printed Banarasi Georgette Saree With Unstitched Blouse Piece",
+    "price" : 950,
+    "discount": 50,
+    "category": "women",
+    "place": "home",
+    "type": "sarees"
+  },
+  {
+    "id" : 16,
+    "img" : ["images/home/sarees/8.webp"],
+    "name" : "Navy Blue Printed Silk Blend Saree With Unstitched Blouse Piece",
+    "price" : 670,
+    "discount": 50,
+    "category": "women",
+    "place": "home",
+    "type": "sarees"
+  },
+  {
+    "id" : 17,
+    "img" : ["images/mens/shirts/shirt1.png",
+             "images/mens/shirts/shirt1-1.png"],
+    "name" : "Men's Regular-Fit Long-Sleeve Two-Pocket Flannel Shirt",
+    "price" : 260,
+    "discount": 14,
+    "category": "men",
+    "type": "shirts"
+  },
+  {
+    "id" : 18,
+    "img" : ["images/mens/shirts/shirt2.png",
+             "images/mens/shirts/shirt2-1.png",
+             "images/mens/shirts/shirt2-2.png"],
+    "name" : "COOFANDY Men's Linen Shirts Short Sleeve Casual Shirts Button Down Shirt for Men",
+    "price" : 245,
+    "discount": 5,
+    "category": "men",
+    "type": "shirts"
+  },
+  {
+    "id" : 19,
+    "img" : ["images/mens/shirts/shirt3.png",
+             "images/mens/shirts/shirt3-1.png"],
+    "name" : "COOFANDY Men's Long Sleeve Button Up Shirt Jacket with Flap Pockets",
+    "price" : 300,
+    "discount": 10,
+    "category": "men",
+    "type": "shirts"
+  },
+  {
+    "id" : 20,
+    "img" : ["images/mens/shirts/shirt4.png",
+             "images/mens/shirts/shirt4-1.png"],
+    "name" : "Mens Short Sleeve Casual Button Down Shirts Summer Untucked Dress Shirts with Pocket",
+    "price" : 340,
+    "discount": 12,
+    "category": "men",
+    "type": "shirts"
+  },
+  {
+    "id" : 21,
+    "img" : ["images/mens/shirts/shirt5.png",
+             "images/mens/shirts/shirt5-1.png"],
+    "name" : "Men's Hawaiian Shirt Short Sleeve Floral Button Down Shirts Tropical Holiday Beach Shirts",
+    "price" : 550,
+    "discount": 15,
+    "category": "men",
+    "type": "shirts"
+  },
+  {
+    "id" : 22,
+    "img" : ["images/mens/shirts/shirt6.png",
+             "images/mens/shirts/shirt6-1.png",
+             "images/mens/shirts/shirt6-2.png"],
+    "name" : "Men's Hawaiian Shirt Short Sleeve Floral Button Down Shirts Tropical Holiday Beach Shirts",
+    "price" : 320,
+    "discount": 15,
+    "category": "men",
+    "type": "shirts"
+  },
+  {
+    "id" : 23,
+    "img" : ["images/mens/coats/coat-1.png",
+             "images/mens/shirts/shirt6-1.png",
+             "images/mens/shirts/shirt6-2.png"],
+    "name" : "Men's Casual Trench Coat Slim Fit Notched Collar Long Jacket Overcoat Single Breasted Pea Coat wih Pockets",
+    "price" : 1250,
+    "discount": 20,
+    "category": "men",
+    "type": "coats"
+  },
+  {
+    "id" : 24,
+    "img" : ["images/mens/coats/coat2.png",
+             "images/mens/coats/coat2-1.png"],
+    "name" : "Men's Casual Trench Coat Slim Fit Notched Collar Long Jacket Overcoat Single Breasted Pea Coat wih Pockets",
+    "price" : 1250,
+    "discount": 20,
+    "category": "men",
+    "type": "coats"
+  },
+  {
+    "id" : 25,
+    "img" : ["images/mens/coats/coat4.png",
+             "images/mens/coats/coat4-1.png",
+             "images/mens/coats/coat4-2.png"],
+    "name" : "INVACHI Mens Wool Blend Coat Winter Trench Coat with Detachable Soft Scarf Single Breasted Overcoat",
+    "price" : 3250,
+    "discount": 15,
+    "category": "men",
+    "type": "coats"
+  },
+  {
+    "id" : 26,
+    "img" : ["images/mens/coats/coat3.png"],
+    "name" : "High-End Suits Men Suit Groomsmen Suit Orange Slim Fit 3 Pieces Suit for Men Notched Lapel Jacket Vest Pants",
+    "price" : 5250,
+    "discount": 32,
+    "category": "men",
+    "type": "coats"
+  },
+  {
+    "id" : 27,
+    "img" : ["images/mens/jeans/jean1.png",
+             "images/mens/jeans/jean1-1.png"],
+    "name" : "Men's Low Stretch Straight-Fit Jeans",
+    "price" : 650,
+    "discount": 28,
+    "category": "men",
+    "type": "jeans"
+  },
+  {
+    "id" : 28,
+    "img" : ["images/mens/jeans/jean2.png",
+             "images/mens/jeans/jean2-1.png",
+             "images/mens/jeans/jean2-2.png"],
+    "name" : "CQR Men's Tactical Pants, Water Resistant Ripstop Cargo Pants, Lightweight EDC Work Hiking Pants, Outdoor Apparel",
+    "price" : 1050,
+    "discount": 15,
+    "category": "men",
+    "type": "jeans"
+  },
+  {
+    "id" : 29,
+    "img" : ["images/mens/toursers/tourser1.png"],
+    "name" : "TACVASEN Men's Summer Outdoor Shorts Quick Dry Water Resistant Cargo Casual Golf Work Hiking Shorts (NO Belt)",
+    "price" : 960,
+    "discount": 22,
+    "category": "men",
+    "type": "tourser"
+  },
+  {
+    "id" : 30,
+    "img" : ["images/mens/toursers/tourser2.png"],
+    "name" : "TRUEWERK Men's Work Shorts - T1 WerkShorts, Quick-Dry, Moisture Wicking, 4-Way Stretch Cargo, 7 Pockets",
+    "price" : 1060,
+    "discount": 14,
+    "category": "men",
+    "type": "tourser"
+  },
+  {
+    "id" : 31,
+    "img" : ["images/mens/inners/brief1.png"],
+    "name" : "BAMBOO COOL Men's Tagless Briefs Coverd Waistband Comfort Soft Underwear with Contour Pouch Breathable Underpants, Multipacks",
+    "price" : 860,
+    "discount": 10,
+    "category": "men",
+    "type": "brief"
+  },
+  {
+    "id" : 32,
+    "img" : ["images/mens/inners/brief2.png",
+             "images/mens/inners/brief2-1.png"],
+    "name" : "Nike Men's All Day Micro Stretch Hip Brief Underwear (3-Pack)",
+    "price" : 860,
+    "discount": 10,
+    "category": "men",
+    "type": "brief"
+  },
+  {
+    "id" : 33,
+    "img" : ["images/mens/inners/brief3.png"],
+    "name" : "BAMBOO COOL Men's No Riding Up Underwear,Breathable Boxer Briefs with ComfortFlexible Waistband,Multipack",
+    "price" : 1560,
+    "discount": 14, 
+    "category": "men",
+    "type": "brief"
+  },
+  {
+    "id" : 34,
+    "img" : ["images/mens/inners/sleeve1.png"],
+    "name" : "BAMBOO COOL Men's No Riding Up Underwear,Breathable Boxer Briefs with ComfortFlexible Waistband,Multipack",
+    "price" : 1560,
+    "discount": 14, 
+    "category": "men",
+    "type": "sleeve"
+  },
+  {
+    "id" : 35,
+    "img" : ["images/womens/tops/top1.png",
+             "images/womens/tops/top1-1.png"],
+    "name" : "Trendy Queen Double Lined Short Sleeve Tshirts for Women Square Neck Cute Crop Top Spring Summer Basic Tees Workout Going Out",
+    "price" : 820,
+    "discount": 14, 
+    "category": "women",
+    "type": "tops"
+  },
+  {
+    "id" : 36,
+    "img" : ["images/womens/tops/top2.png",
+             "images/womens/tops/top2-1.png",
+            "images/womens/tops/top2-2.png"],
+    "name" : "Sampeel Women Blouses Dressy Casual 3/4 Length Sleeve Tops Eyelet Lace Spring Summer Shirts Beach Vacation Clothes",
+    "price" : 560,
+    "discount": 14, 
+    "category": "women",
+    "type": "tops"
+  },
+  {
+    "id" : 37,
+    "img" : ["images/womens/tops/top3.png",
+             "images/womens/tops/top3-1.png"],
+    "name" : "AUTOMET Womens Loose Fit Casual Flowy Tank Tops Square Neck Trendy Sleeveless Summer Tops ",
+    "price" : 620,
+    "discount": 14, 
+    "category": "women",
+    "type": "tops"
+  }
+    
+]

@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Anta&family=Boldonse&family=Dosis:wght@200..800&family=Iceberg&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Varela+Round&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.top-bar {
+  background: #ffb6c1;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.scroll-text {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll 40s linear infinite;
+  font-family: Poppins;
+  margin: 6px 0px;
+}
+
+.scroll-text span{
+  margin: 0px 20px;
+}
+
+.scroll-text:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+.navbar{
+  background-color: #fff0f5;
+  font-family: "Playfair Display", serif;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.offcanvas{
+  z-index: 10000;
+}
+
+.navbar-brand{
+  font-weight: 600;
+}
+
+.nav-link{
+  color: #444;
+}
+
+.nav-link:hover{
+  color: #e91e63;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+form{
+  width: 700px;
+}
+
+.form-control:focus{
+    box-shadow: none;
+}
+
+.banner-img{
+  height: 600px;
+}
+
+@media (max-width: 768px) {
+  .banner-img{
+    height: 200px;
+  }
+  .carousel-control-next,
+  .carousel-control-prev{
+    width: 25px;
+    height: 25px;
+  }
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 50px;
+  height: 50px;
+  background-color: #e91e63;
+  border-radius: 50%;
+  top: 50%;
+  margin: 0px 40px;
+  transform: translateY(-50%);
+}
+
+form{
+  width: 700px;
+}
+
+.shop-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  height: calc(100vh - 60px);
+}
+
+.filters {
+  width: 260px;
+  background: #fff;
+  padding: 20px;
+  overflow-y: auto; 
+  border-right: 1px solid #eee;
+}
+
+.filters::-webkit-scrollbar {
+  display: none;
+}
+
+.filters h4 {
+  margin-bottom: 10px;
+}
+
+.filters h6, .filters h5 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.filters label {
+  display: block;
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.filters input {
+  margin-right: 6px;
+}
+
+.shop-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.shopping {
+  flex: 1;
+  overflow-y: auto; 
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.shopping::-webkit-scrollbar {
+  display: none; 
+}
+
+.product-link{
+  text-decoration: none;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  overflow: hidden;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: fill;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+
+.card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.card p {
+  color: rgb(88, 88, 88);
+  font-weight: bold;
+}
+
+.rating{
+  text-align: left;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.discount {
+  background: linear-gradient(135deg, #ff4d6d, #ff1e56);
+  color: white;
+  font-size: 11px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  box-shadow: 0 4px 12px rgba(255, 77, 109, 0.3);
+  font-weight: 600;
+}
+
+.btns{
+  display: flex;
+  gap: 10px;
+}
+
+.cart-btn {
+  background: #ff4d6d;
+  color: white;
+  padding: 12px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.buy{
+  background: black;
+  color: white;
+  padding: 12px;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.offcanvas {
+  width: 280px;
+  transition: transform 0.4s ease-in-out;
+}
+
+@media (max-width: 992px) {
+  .shop-container {
+    flex-direction: column;
+  }
+
+  .shopping {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .shopping {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .offcanvas {
+    width: 80% !important;
+    margin-top: 50px;
+  }
+}
+
